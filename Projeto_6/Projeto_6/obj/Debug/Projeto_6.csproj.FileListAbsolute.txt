@@ -1,0 +1,7 @@
+E:\Projeto_6\Projeto_6\bin\Debug\Projeto_6.exe.config
+E:\Projeto_6\Projeto_6\bin\Debug\Projeto_6.exe
+E:\Projeto_6\Projeto_6\bin\Debug\Projeto_6.pdb
+E:\Projeto_6\Projeto_6\obj\Debug\Projeto_6.csproj.AssemblyReference.cache
+E:\Projeto_6\Projeto_6\obj\Debug\Projeto_6.csproj.CoreCompileInputs.cache
+E:\Projeto_6\Projeto_6\obj\Debug\Projeto_6.exe
+E:\Projeto_6\Projeto_6\obj\Debug\Projeto_6.pdb
