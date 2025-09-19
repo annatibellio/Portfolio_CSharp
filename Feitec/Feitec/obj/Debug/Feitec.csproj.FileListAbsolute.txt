@@ -1,0 +1,15 @@
+E:\Feitec\Feitec\bin\Debug\Feitec.exe.config
+E:\Feitec\Feitec\bin\Debug\Feitec.exe
+E:\Feitec\Feitec\bin\Debug\Feitec.pdb
+E:\Feitec\Feitec\obj\Debug\Feitec.csproj.AssemblyReference.cache
+E:\Feitec\Feitec\obj\Debug\Feitec.csproj.CoreCompileInputs.cache
+E:\Feitec\Feitec\obj\Debug\Feitec.exe
+E:\Feitec\Feitec\obj\Debug\Feitec.pdb
+D:\Feitec\Feitec\bin\Debug\Feitec.exe.config
+D:\Feitec\Feitec\bin\Debug\Feitec.exe
+D:\Feitec\Feitec\bin\Debug\Feitec.pdb
+D:\Feitec\Feitec\obj\Debug\Feitec.csproj.AssemblyReference.cache
+D:\Feitec\Feitec\obj\Debug\Feitec.csproj.CoreCompileInputs.cache
+D:\Feitec\Feitec\obj\Debug\Feitec.exe
+D:\Feitec\Feitec\obj\Debug\Feitec.pdb
+D:\Feitec\Feitec\obj\Debug\Feitec.exe.config
